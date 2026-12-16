@@ -121,16 +121,11 @@ Exemple de question complexe testée : *« What is the difference between URSP r
 | What is the process for retrieving further information about the features introduced in 3GPP Release 16? | *3GPP Ultimate web site* |
 | What is the primary focus of 3GPP Release 15? | *Feature* |
 
-## 🔍 Analyse
 
-- **Le RAG ancre les réponses dans le corpus.** Des réponses comme « 3GPP Ultimate web site » ou « Ultra Reliable Low Latency Communication… » sont extraites des documents, ce qui montre que la récupération fonctionne.
-- **Gain modeste sur les métriques.** BERTScore F1 passe de 0.827 à 0.834 et ROUGE-2 de 0.007 à 0.029. L'écart est faible et mesuré sur 20 questions, sans répétition ni test de significativité.
-- **Les scores lexicaux restent bas.** Flan-T5 produit des réponses **très courtes** (quelques mots, parfois un seul comme « Feature »), alors que les références sont des phrases complètes. ROUGE, BLEU et le cosinus TF-IDF pénalisent alors fortement, même quand la réponse est pertinente. BERTScore, plus sémantique, est plus indulgent.
-- **Qualité inégale des réponses.** Certaines sont exactes mais incomplètes, d'autres hors sujet (par exemple la question sur le spectre licencié ou non obtient un fragment sans rapport). Les limites de Flan-T5 et du découpage en chunks de caractères y contribuent.
 
 ## 🔮 Perspectives d'architecture avancée
 
-Au-delà des corrections ci-dessus, des optimisations sont envisagées pour faire évoluer ce système vers une architecture RAG plus robuste. Elles sont **à l'état de conception** : seule la technique HyDE a été prototypée dans le notebook (voir ses limites plus haut).
+Plusieurs pistes d'amélioration sont envisagées afin de faire évoluer le système vers une architecture RAG plus robuste et plus performante. Le notebook présente des expérimentations préliminaires autour de la décomposition des questions et de la génération de documents hypothétiques (HyDE), dont l'intégration reste à finaliser.
 
 | Optimisation | Principe | Apport attendu |
 |--------------|----------|----------------|
