@@ -160,9 +160,9 @@ pip install -U langchain langchain-community
 ## 📁 Structure du dépôt
 
 ```
-.
-├── RAG_Telecom.ipynb   # Notebook complet (baseline, RAG classique, RAG avancé)
-└── README.md
+RAG_Telecom
+    ├── RAG_Telecom_test.ipynb   # Notebook complet (baseline, RAG classique, RAG avancé)
+    └── README.md
 ```
 
 ## 👤 Auteur
